@@ -230,13 +230,13 @@ export default function Home() {
           <div className="grid sm:grid-cols-2 gap-8">
             {/* Rebekah */}
             <div className="rounded-3xl border border-[#f0e8f0] bg-[#fdf5ff] overflow-hidden">
-              <div className="w-full h-72 overflow-hidden">
+              <div className="w-full h-96 overflow-hidden">
                 <Image
                   src="/rebekah.jpg"
                   alt="Rebekah"
                   width={600}
-                  height={400}
-                  className="w-full h-full object-cover object-top"
+                  height={800}
+                  className="w-full h-full object-cover object-[center_20%]"
                 />
               </div>
               <div className="p-8">
@@ -263,7 +263,7 @@ export default function Home() {
             </div>
             {/* Michael */}
             <div className="rounded-3xl border border-[#e8e4f8] bg-[#f5f3ff] overflow-hidden">
-              <div className="w-full h-72 bg-[#ddd5f5] flex items-center justify-center text-8xl">
+              <div className="w-full h-96 bg-[#ddd5f5] flex items-center justify-center text-8xl">
                 👨‍💻
               </div>
               <div className="p-8">
