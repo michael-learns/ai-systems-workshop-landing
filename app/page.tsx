@@ -179,12 +179,22 @@ export default function Home() {
               <h3 className="text-2xl font-bold text-[#1a1a1a] mb-3">
                 Workflows That Actually Work
               </h3>
-              <p className="text-[#555] leading-relaxed text-sm">
+              <p className="text-[#555] leading-relaxed text-sm mb-4">
                 Rebekah shows you the exact workflows online creators and VAs use
                 to scale their time — the ones she&apos;s seen work in the real world.
                 You&apos;ll understand <em>what</em> to automate before you touch a
                 single tool.
               </p>
+              <div className="flex flex-wrap gap-2">
+                {["Notion", "Telegram", "Fillout.com"].map((tool) => (
+                  <span
+                    key={tool}
+                    className="text-xs bg-[#e8f4e8] text-[#2d7a2d] px-2.5 py-1 rounded-full font-medium"
+                  >
+                    {tool}
+                  </span>
+                ))}
+              </div>
             </div>
             {/* Part 2 */}
             <div className="bg-white rounded-2xl p-8 border border-[#d8d0f0]">
@@ -226,11 +236,21 @@ export default function Home() {
               <p className="text-xs text-[#888] font-medium uppercase tracking-wide mb-4">
                 Workflow Strategist · VA Expert
               </p>
-              <p className="text-sm text-[#555] leading-relaxed">
+              <p className="text-sm text-[#555] leading-relaxed mb-4">
                 Rebekah has spent years helping online businesses and creators
                 design smarter systems. She knows which workflows are worth
                 building and which ones are just busywork dressed up as process.
               </p>
+              <div className="flex flex-wrap gap-2">
+                {["Notion", "Telegram", "Fillout.com"].map((tool) => (
+                  <span
+                    key={tool}
+                    className="text-xs bg-[#f0e8ff] text-[#6d28d9] px-2.5 py-1 rounded-full font-medium"
+                  >
+                    {tool}
+                  </span>
+                ))}
+              </div>
             </div>
             {/* Michael */}
             <div className="rounded-2xl border border-[#e8e4f8] bg-[#f5f3ff] p-8">
