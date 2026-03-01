@@ -217,9 +217,9 @@ export default function Home() {
       </section>
 
       {/* ── HOSTS ── */}
-      <section className="py-20 px-6">
-        <div className="max-w-4xl mx-auto">
-          <div className="text-center mb-14">
+      <section className="py-24 px-6">
+        <div className="max-w-5xl mx-auto">
+          <div className="text-center mb-16">
             <p className="text-xs font-semibold tracking-widest uppercase text-[#6b6b6b] mb-3">
               Your Hosts
             </p>
@@ -227,52 +227,66 @@ export default function Home() {
               Meet the people running this
             </h2>
           </div>
-          <div className="grid sm:grid-cols-2 gap-6">
+          <div className="grid sm:grid-cols-2 gap-8">
             {/* Rebekah */}
-            <div className="rounded-2xl border border-[#f0e8f0] bg-[#fdf5ff] p-8">
-              <div className="w-16 h-16 rounded-full overflow-hidden mb-5">
+            <div className="rounded-3xl border border-[#f0e8f0] bg-[#fdf5ff] overflow-hidden">
+              <div className="w-full h-72 overflow-hidden">
                 <Image
                   src="/rebekah.jpg"
                   alt="Rebekah"
-                  width={64}
-                  height={64}
-                  className="w-full h-full object-cover"
+                  width={600}
+                  height={400}
+                  className="w-full h-full object-cover object-top"
                 />
               </div>
-              <h3 className="text-xl font-bold text-[#1a1a1a] mb-1">Rebekah</h3>
-              <p className="text-xs text-[#888] font-medium uppercase tracking-wide mb-4">
-                Workflow Strategist · VA Expert
-              </p>
-              <p className="text-sm text-[#555] leading-relaxed mb-4">
-                Rebekah has spent years helping online businesses and creators
-                design smarter systems. She knows which workflows are worth
-                building and which ones are just busywork dressed up as process.
-              </p>
-              <div className="flex flex-wrap gap-2">
-                {["Notion", "Telegram", "Fillout.com"].map((tool) => (
-                  <span
-                    key={tool}
-                    className="text-xs bg-[#f0e8ff] text-[#6d28d9] px-2.5 py-1 rounded-full font-medium"
-                  >
-                    {tool}
-                  </span>
-                ))}
+              <div className="p-8">
+                <h3 className="text-2xl font-bold text-[#1a1a1a] mb-1">Rebekah</h3>
+                <p className="text-xs text-[#888] font-medium uppercase tracking-wide mb-4">
+                  Workflow Strategist · VA Expert
+                </p>
+                <p className="text-sm text-[#555] leading-relaxed mb-5">
+                  Rebekah has spent years helping online businesses and creators
+                  design smarter systems. She knows which workflows are worth
+                  building and which ones are just busywork dressed up as process.
+                </p>
+                <div className="flex flex-wrap gap-2">
+                  {["Notion", "Telegram", "Fillout.com"].map((tool) => (
+                    <span
+                      key={tool}
+                      className="text-xs bg-[#f0e8ff] text-[#6d28d9] px-3 py-1.5 rounded-full font-medium"
+                    >
+                      {tool}
+                    </span>
+                  ))}
+                </div>
               </div>
             </div>
             {/* Michael */}
-            <div className="rounded-2xl border border-[#e8e4f8] bg-[#f5f3ff] p-8">
-              <div className="w-14 h-14 rounded-full bg-[#ddd5f5] flex items-center justify-center text-2xl mb-5">
+            <div className="rounded-3xl border border-[#e8e4f8] bg-[#f5f3ff] overflow-hidden">
+              <div className="w-full h-72 bg-[#ddd5f5] flex items-center justify-center text-8xl">
                 👨‍💻
               </div>
-              <h3 className="text-xl font-bold text-[#1a1a1a] mb-1">Michael</h3>
-              <p className="text-xs text-[#888] font-medium uppercase tracking-wide mb-4">
-                AI Systems Builder
-              </p>
-              <p className="text-sm text-[#555] leading-relaxed">
-                Michael builds AI-powered systems for businesses and teaches
-                non-technical people how to use them. He runs multiple AI agents
-                himself and will show you exactly how to set one up from scratch.
-              </p>
+              <div className="p-8">
+                <h3 className="text-2xl font-bold text-[#1a1a1a] mb-1">Michael</h3>
+                <p className="text-xs text-[#888] font-medium uppercase tracking-wide mb-4">
+                  AI Systems Builder
+                </p>
+                <p className="text-sm text-[#555] leading-relaxed mb-5">
+                  Michael builds AI-powered systems for businesses and teaches
+                  non-technical people how to use them. He runs multiple AI agents
+                  himself and will show you exactly how to set one up from scratch.
+                </p>
+                <div className="flex flex-wrap gap-2">
+                  {["OpenClaw", "AI Agents", "Automation"].map((tool) => (
+                    <span
+                      key={tool}
+                      className="text-xs bg-[#e8e4f8] text-[#4c1d95] px-3 py-1.5 rounded-full font-medium"
+                    >
+                      {tool}
+                    </span>
+                  ))}
+                </div>
+              </div>
             </div>
           </div>
         </div>
