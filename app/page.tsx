@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import Image from "next/image";
 
 const problems = [
   {
@@ -229,8 +230,14 @@ export default function Home() {
           <div className="grid sm:grid-cols-2 gap-6">
             {/* Rebekah */}
             <div className="rounded-2xl border border-[#f0e8f0] bg-[#fdf5ff] p-8">
-              <div className="w-14 h-14 rounded-full bg-[#e8d5f5] flex items-center justify-center text-2xl mb-5">
-                👩‍💼
+              <div className="w-16 h-16 rounded-full overflow-hidden mb-5">
+                <Image
+                  src="/rebekah.jpg"
+                  alt="Rebekah"
+                  width={64}
+                  height={64}
+                  className="w-full h-full object-cover"
+                />
               </div>
               <h3 className="text-xl font-bold text-[#1a1a1a] mb-1">Rebekah</h3>
               <p className="text-xs text-[#888] font-medium uppercase tracking-wide mb-4">
